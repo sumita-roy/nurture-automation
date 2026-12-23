@@ -1,20 +1,20 @@
-# Multi-channel nurture automation
+# Nurture journeys, one stage at a time
 
-An AI-assisted build of email and WhatsApp journeys that prompt students to take their next step toward a university application. I directed and reviewed the work; an AI assistant did the hands-on setup.
+Students do not go from hello to application in one jump. So I did not want one message pretending they do.
 
-## The problem
+This is a case study of email and WhatsApp journeys that nudge a student to the next stage. I directed and reviewed the work, and an AI assistant did the hands-on setup.
 
-Students move through several stages, from first connecting with a university to applying. Each stage needs its own timely message, on two products, without rebuilding every journey by hand.
+## The brief
 
-## What was built
+Two products, several stages each, and no appetite for rebuilding every journey from scratch.
+
+## What got built
 
 - 11 emails and 9 WhatsApp messages
 - 20 behaviour-triggered workflows, adapted from existing templates
 - One campaign grouping the emails for reporting
 
-## Journey design
-
-Each message has one job: move the student to the next stage.
+## The shape of it
 
 ```mermaid
 flowchart LR
@@ -23,26 +23,17 @@ flowchart LR
 
 This is a simplified view. Stages and channels differ between the two products.
 
-## Reusable process
+## What I would tell a friend
 
-1. Draft the copy for each stage.
-2. Clone a proven journey.
-3. Replace the institution's identifiers in every trigger.
-4. Attach the matching message.
-5. Read every trigger and template back before launch.
-6. Leave activation to a human reviewer.
+- **Cloning saves time and copies mistakes.** Some existing long list and shortlist triggers were swapped.
+- **Check the status filter.** Without one, a message can arrive at the wrong stage.
+- **Click the links.** Drafts can point to a demo site.
 
-## What I learned
+## Borrow it
 
-- Cloned workflows carry their source's mistakes. Checking triggers first showed that some had the long list and shortlist conditions swapped.
-- A missing status filter can send a message at the wrong stage.
-- Links copied from drafts can point to a demo site, so check them before launch.
-
-## In this repository
-
-- [SKILL.md](SKILL.md): a generic version of the process for an AI assistant. This public version has not been tested.
+- [SKILL.md](SKILL.md): the process as a generic AI skill. This public version has not been tested.
 - [CHECKLIST.md](CHECKLIST.md): a blank launch checklist.
+- [Automation trigger audit](https://github.com/sumita-roy/automation-trigger-audit): the checking step on its own.
+- [One next step](https://github.com/sumita-roy/one-next-step-messaging): how to write the messages.
 
-## Note
-
-Company names, identifiers, links and message copy are deliberately left out. No performance results are claimed.
+Company names, IDs, links and message copy are left out on purpose. No performance results are claimed.
